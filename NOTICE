@@ -1,0 +1,13 @@
+This project includes code from PyTorch Lightning
+(https://github.com/Lightning-AI/pytorch-lightning),
+licensed under the Apache License 2.0.
+See licenses/PYTORCH_LIGHTNING for the full license text.
+
+Specifically, the file:
+  rsna/lib/weight_averaging.py
+is derived from PyTorch Lightning and retains its original license.
+Modifications are noted within the file header.
+
+All other source code in this repository is licensed under
+the Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
+See LICENSE for details.
